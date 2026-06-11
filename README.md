@@ -1,6 +1,6 @@
 # Dacite YAML Config Template
 
-Reusable scaffolding for the YAML + [dacite](https://github.com/konradhalas/dacite)
+Reusable scaffolding for a YAML + [dacite](https://github.com/konradhalas/dacite)
 config pattern. Copy `config/` into a new project, edit the two CUSTOMIZE blocks
 at the top of [config/__init__.py](config/__init__.py), update the example YAML
 files, and you get:
