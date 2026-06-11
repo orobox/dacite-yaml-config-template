@@ -1,0 +1,10 @@
+# Read-only data shipped with the package. Not copied to the user dir
+# and not overridable via env vars. For constants and lookup tables.
+
+endpoints:
+  status: /healthz
+  metrics: /metrics
+
+limits:
+  max_retries: 3
+  timeout_seconds: 30

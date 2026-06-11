@@ -1,0 +1,14 @@
+# Bundled defaults. Copied to ~/.config/<APP_NAME>/config.yml on first run.
+# Any "<REPLACE_ME>" not supplied via an env var will be prompted for at
+# that time. Also re-read on every load to backfill keys missing from the
+# user's copy.
+
+app:
+  name: my-app
+  log_level: INFO
+
+database:
+  host: localhost
+  port: 5432
+  username: <REPLACE_ME>
+  password: <REPLACE_ME>
